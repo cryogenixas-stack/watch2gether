@@ -1,0 +1,22 @@
+[class*="UnauthorizedBanner__wrapper"],
+.vkuiFixedLayout__filled,
+.vkuiPanelHeader__fixed {
+  background-color: #19191a !important;
+}
+.vkui--vkBase--dark,
+.vkui--vkCom--dark,
+[scheme="space_gray"] {
+  --vkui--color_background: transparent !important;
+  --vkui--color_background_content: transparent !important;
+}
+html {
+  background-color: transparent !important;
+  position: unset !important; // re-enables scrolling after hiding promo dialogs
+}
+* {
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+}
+div:has(> div > #video_showcase_first_session_app_promo),
+[class*="OpenInAppPromoButton__fixedLayout"] {
+  display: none !important;
+}

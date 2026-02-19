@@ -1,0 +1,99 @@
+/* Make backgrounds transparent so app background shows through */
+html, body {
+  background-color: transparent !important;
+}
+
+/* Add text shadows for readability on transparent backgrounds */
+* {
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+/* Ensure scrolling works in WebView - must use specific selector to override Rutube's inline styles */
+body.wdp-scroll {
+  touch-action: pan-x pan-y !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: auto !important;
+}
+
+/* Also target body with inline touch-action for extra specificity */
+body[style*="touch-action"] {
+  touch-action: pan-x pan-y !important;
+}
+
+html {
+  -webkit-overflow-scrolling: touch !important;
+}
+
+/* Hide cookie consent messages (desktop and mobile) */
+[class*="cookie-message-module"],
+[class*="cookie-message-mobile-module"] {
+  display: none !important;
+}
+
+/* Hide menu overlay that can interfere with touch events */
+[class*="menu-module__overlay"] {
+  display: none !important;
+}
+
+/* Hide PREMIER/promo popup overlays */
+[class*="wdp-popup-overlay-module"],
+[class*="wdp-onboardings-inventory-module"] {
+  display: none !important;
+}
+
+/* Hide safe mode banner */
+[class*="safe-mode-"] {
+  display: none !important;
+}
+
+/* Hide notification wrapper (VPN warnings, etc) */
+[class*="wdp-notification-module"] {
+  display: none !important;
+}
+
+/* Hide push notification dialogs */
+[class*="push-notification"],
+[class*="notification-dialog"] {
+  display: none !important;
+}
+
+/* Hide elements with aria-label containing "cookies" or "оповещ" (notifications) */
+[aria-label*="cookie" i],
+[aria-label*="cookies" i],
+[aria-label*="оповещ"] {
+  display: none !important;
+}
+
+/* Hide app install banner */
+[class*="communication-banner-module"] {
+  display: none !important;
+}
+
+/* Hide VPN warning and message notifications */
+[class*="message-container-module"],
+[class*="message-module__message"] {
+  display: none !important;
+}
+
+/* Hide bottom bar with notifications */
+[class*="bottom-bar-components-module"] {
+  display: none !important;
+}
+
+/* Hide interests selection popup */
+[class*="wdp-popup-select-interests-module"],
+[class*="wdp-interests-chips-module"] {
+  display: none !important;
+}
+
+/* Make video page content areas transparent */
+[class*="video-pageinfo-container-module"],
+[class*="video-page-container-module"],
+[class*="application-module__container"],
+[class*="application-module__content"],
+[class*="wdp-videopage-description-module"],
+[class*="wdp-comments-module"],
+[class*="wdp-video-options-row-module"],
+[class*="wdp-see-also-module"] {
+  background-color: transparent !important;
+}

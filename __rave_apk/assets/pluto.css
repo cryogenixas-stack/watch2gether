@@ -1,0 +1,129 @@
+html,
+div:not([role="row"]):not([role="row"] *):not([role="dialog"]):not([role="dialog"] *),
+c-wiz,
+span {
+  color: white !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5) !important;
+  background-color: transparent !important;
+}
+
+div[role="grid"] {
+  background-image: none !important;
+}
+
+#onetrust-banner-sdk {
+    display: none !important;
+}
+
+.onetrust-pc-dark-filter {
+    display: none !important;
+}
+
+section[aria-label="Main Menu"] {
+  background-color: rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: blur(30px);
+  backdrop-filter: blur(30px);
+  padding-bottom: 15px;
+}
+
+section[aria-label="Main Menu"] a {
+  position: relative;
+  left: -35px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+div[role*="row"],
+div[role="gridcell"] span,
+div[role="gridcell"] .name-item,
+div[role="gridcell"] .description,
+div[role="gridcell"] .metadata,
+div[role="gridcell"] .rating {
+  opacity: 0;
+  animation: fadeIn 0.4s ease-in forwards;
+}
+
+div[class*="timelineItem"],
+div[role*="img"] {
+  background-color: rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: blur(30px);
+  backdrop-filter: blur(30px);
+}
+
+svg {
+  fill: white !important;
+}
+
+a svg {
+  fill: white !important;
+}
+
+footer[role="contentinfo"], div[class^="notificationOverlay"] {
+  display: none;
+}
+
+body {
+  background-color: transparent !important;
+}
+
+div[style="transform-origin: left top;"] {
+  visibility: hidden !important;
+}
+
+div[data-initial-search-value],
+div[role="listbox"],
+div[role="navigation"],
+div[role="menu"] {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  -webkit-backdrop-filter: blur(30px) !important;
+  backdrop-filter: blur(30px) !important;
+}
+
+div[data-initial-search-value],
+div[role="listbox"] {
+  border: 0px !important;
+  padding: 0px 0 !important;
+}
+
+div[data-initial-search-value] input,
+div[role="listbox"] div {
+  background-color: transparent !important;
+}
+
+div[data-initial-search-value] svg {
+  fill: rgba(64, 64, 64, 1) !important;
+}
+
+div[role="checkbox"] svg {
+  fill: rgba(219, 219, 219, 1) !important;
+}
+
+div[role="navigation"] div,
+div[role="listbox"] div {
+  color: black !important;
+  border: 0px 0 !important;
+}
+
+div[role="listbox"] span,
+div[role="menu"] div,
+textarea {
+  color: rgba(64, 64, 64, 1) !important;
+}
+
+input[type="text"] {
+  color: black !important;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: white !important;
+}

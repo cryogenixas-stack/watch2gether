@@ -1,0 +1,8 @@
+env: load .env
+env: export EXPO_PUBLIC_TOKEN_SERVER_URL EXPO_PUBLIC_PAIR_CHANNEL
+Starting project at C:\Users\24h2\Desktop\PingvinApp\watch2gether
+React Compiler enabled
+Metro is running in CI mode, reloads are disabled. Remove CI=true to enable watch mode.
+Starting Metro Bundler
+Waiting on http://localhost:8087
+Logs for your project will appear below.

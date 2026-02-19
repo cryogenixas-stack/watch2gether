@@ -1,0 +1,5 @@
+com.adsbynimbus.render.AdMobRenderer$Factory
+com.adsbynimbus.render.VideoAdRenderer
+com.adsbynimbus.render.StaticAdRenderer
+com.adsbynimbus.render.VungleRenderer$Factory
+com.adsbynimbus.render.FANAdRenderer

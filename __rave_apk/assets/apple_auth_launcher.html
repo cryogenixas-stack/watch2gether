@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apple Sign In</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: transparent;
+        }
+    </style>
+</head>
+<body>
+    <script type="text/javascript" src="https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js"></script>
+    <div id="appleid-signin" data-color="black" data-border="true" data-type="sign in"></div>
+    <script type="text/javascript">
+        var CLIENT_ID = 'sh.weme.wemesh';
+        var REDIRECT_URI = 'https://wemesh-inc-84382.firebaseapp.com/__/auth/handler';
+        var SCOPES = 'name email';
+
+        // Read state from URL query parameter (passed from Android)
+        var urlParams = new URLSearchParams(window.location.search);
+        var STATE = urlParams.get('state') || 'android_auth_state_fallback';
+        console.log('[AppleAuth] Using state: ' + STATE.substring(0, 8) + '...');
+
+        // Generate random nonce
+        function generateNonce(length) {
+            var chars = 'abcdefghijklmnopqrstuvwxyz0123456789';
+            var array = new Uint8Array(length);
+            crypto.getRandomValues(array);
+            var result = '';
+            for (var i = 0; i < length; i++) {
+                result += chars.charAt(array[i] % chars.length);
+            }
+            return result;
+        }
+
+        var nonce = generateNonce(32);
+        console.log('[AppleAuth] Initializing with nonce: ' + nonce.substring(0, 8) + '...');
+        console.log('[AppleAuth] Redirect URI: ' + REDIRECT_URI);
+
+        AppleID.auth.init({
+            clientId: CLIENT_ID,
+            scope: SCOPES,
+            redirectURI: REDIRECT_URI,
+            state: STATE,
+            nonce: nonce,
+            usePopup: false
+        });
+
+        // Auto-click the sign-in button
+        console.log('[AppleAuth] Auto-clicking sign-in button');
+        document.getElementById('appleid-signin').click();
+    </script>
+</body>
+</html>

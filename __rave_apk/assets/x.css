@@ -1,0 +1,93 @@
+html {
+  color-scheme: dark;
+  background-color: #121212; /* Dark background color */
+  text-shadow: var(--text-shadow-dark);
+}
+
+#typeaheadDropdown-1 {
+  background-color: black !important;
+}
+
+#typeaheadDropdown-2 {
+  background-color: black !important;
+}
+
+:has(#typeaheadDropdown-1), :has(#typeaheadDropdown-2), form > div:nth-child(2) > :first-child {
+  background-color: black !important;
+}
+
+/* Media scrubber */
+div:has(> div[role="slider"]) {
+	background-color: gray !important;
+}
+
+div:has(> div[role="slider"]) * {
+	background-color: white !important;
+}
+
+/* Notification badge */
+div[dir="ltr"][aria-live="polite"] {
+  background-color: rgb(29, 155, 240) !important;
+  border-radius: 50px !important;
+}
+
+form[aria-label="Search"][role="search"] > div:first-child {
+    background-color: rgb(32, 35, 39) !important;
+    border-radius: 50px;
+}
+
+[data-testid="TopNavBar"] {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent background */
+}
+
+[data-testid="BottomBar"]:not([data-testid="BottomBar"] *) {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(15px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+header[role="banner"]:not(header[role="banner"] *) {
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+[data-testid="typeaheadResult"]:not([data-testid="typeaheadResult"] *) {
+  background-color: rgba(0, 0, 0, 1) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+[data-testid="UserCell"]:not([data-testid="UserCell"]) * {
+  background-color: rgba(0, 0, 0, 1) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+article:not(article *) {
+  background-color: rgba(0, 0, 0, 0.25) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+div[role="dialog"]:not(div[role="dialog"] *) {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+[data-testid="sheetDialog"] {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent background */
+  -webkit-backdrop-filter: blur(5px); /* Apply blur effect */
+  backdrop-filter: blur(5px); /* Apply blur effect */
+}
+
+@media (prefers-color-scheme: dark) {
+  div, *:not([data-testid="BottomBar"]):not([data-testid="BottomBar"] *):not([data-testid="typeaheadResult"]):not([data-testid="typeaheadResult"] *):not([data-testid="UserCell"]):not([data-testid="UserCell"] *):not(article):not(div[role="dialog"]):not(div[role="dialog"] *):not(#typeaheadDropdown-1):not(#typeaheadDropdown-2):not(:has(#typeaheadDropdown-1)):not(:has(#typeaheadDropdown-2)):not(div[dir="ltr"][aria-live="polite"]):not(form[aria-label="Search"][role="search"] *):not(div[data-testid="TopNavBar"]):not(div[data-testid="sheetDialog"]):not(div:has(> div[role="slider"])):not(div:has(> div[role="slider"]) *) {
+	background-color: transparent !important; /* Transparent background in dark mode */
+	text-shadow: var(--text-shadow-dark, inherit) !important; /* Adjust text color for dark mode */
+  }
+}
+
+:root {
+  --text-shadow-dark: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}

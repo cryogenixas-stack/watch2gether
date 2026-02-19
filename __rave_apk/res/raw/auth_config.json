@@ -1,0 +1,12 @@
+{
+  "client_id": "357028413082-r6v0lltk6c0buoa0ksq1ah33m7160gi9.apps.googleusercontent.com",
+  "redirect_uri": "com.googleusercontent.apps.357028413082-r6v0lltk6c0buoa0ksq1ah33m7160gi9:/oauth2redirect",
+  "authorization_scope": "openid email profile",
+  "end_session_redirect_uri": "com.wemesh.android:/oauth2redirect",
+  "discovery_uri": "https://accounts.google.com/.well-known/openid-configuration",
+  "authorization_endpoint_uri": "",
+  "token_endpoint_uri": "",
+  "registration_endpoint_uri": "",
+  "user_info_endpoint_uri": "",
+  "https_required": true
+}
